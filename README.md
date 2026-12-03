@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Shalu004/DSA-LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Shalu004/DSA-LeetCode/tree/master/0904-fruit-into-baskets) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Shalu004/DSA-LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1267-count-servers-that-communicate](https://github.com/Shalu004/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Shalu004/DSA-LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shalu004/DSA-LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Shalu004/DSA-LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Shalu004/DSA-LeetCode/tree/master/0383-ransom-note) |
+| [1267-count-servers-that-communicate](https://github.com/Shalu004/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Sliding Window
 |  |
 | ------- |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Shalu004/DSA-LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0572-subtree-of-another-tree](https://github.com/Shalu004/DSA-LeetCode/tree/master/0572-subtree-of-another-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shalu004/DSA-LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1267-count-servers-that-communicate](https://github.com/Shalu004/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -228,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Shalu004/DSA-LeetCode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shalu004/DSA-LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shalu004/DSA-LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1267-count-servers-that-communicate](https://github.com/Shalu004/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
 |  |
 | ------- |
@@ -273,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Shalu004/DSA-LeetCode/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/Shalu004/DSA-LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [1267-count-servers-that-communicate](https://github.com/Shalu004/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -333,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shalu004/DSA-LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Union-Find
+|  |
+| ------- |
+| [1267-count-servers-that-communicate](https://github.com/Shalu004/DSA-LeetCode/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
