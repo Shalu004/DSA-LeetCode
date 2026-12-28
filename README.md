@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shalu004/DSA-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shalu004/DSA-LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shalu004/DSA-LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/Shalu004/DSA-LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Shalu004/DSA-LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Shalu004/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Shalu004/DSA-LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/Shalu004/DSA-LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shalu004/DSA-LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shalu004/DSA-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/Shalu004/DSA-LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shalu004/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Shalu004/DSA-LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
@@ -339,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shalu004/DSA-LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Shalu004/DSA-LeetCode/tree/master/2295-replace-elements-in-an-array) |
+| [3069-distribute-elements-into-two-arrays-i](https://github.com/Shalu004/DSA-LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Shalu004/DSA-LeetCode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Shalu004/DSA-LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shalu004/DSA-LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
